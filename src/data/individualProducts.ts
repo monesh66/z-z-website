@@ -87,6 +87,66 @@ export const individualProducts: IndividualProduct[] = [
     specs: "5% / 25% Broken | Sortex Cleaned | High Yield",
     origin: "Andhra Pradesh & Chhattisgarh, India"
   },
+  {
+    id: "black-kavuni-rice",
+    name: "Black Rice (Karuppu Kavuni)",
+    category: "Rice & Rice Products",
+    categorySlug: "rice-and-rice-products",
+    hsnCode: "10063090",
+    image: "/images/products/rice_black_kavuni.jpg",
+    specs: "Heirloom Antioxidant-Rich | Unpolished | 100% Sortex",
+    origin: "Chettinad & Cauvery Delta, Tamil Nadu"
+  },
+  {
+    id: "red-kavuni-rice",
+    name: "Red Kavuni Rice (Traditional Red Rice)",
+    category: "Rice & Rice Products",
+    categorySlug: "rice-and-rice-products",
+    hsnCode: "10063090",
+    image: "/images/products/rice_red_kavuni.jpg",
+    specs: "Unpolished Whole Grain | High Fiber | Nutrient-Dense",
+    origin: "Tamil Nadu, India"
+  },
+  {
+    id: "kerala-matta-rice",
+    name: "Kerala Matta Rice (Rosematta Parboiled)",
+    category: "Rice & Rice Products",
+    categorySlug: "rice-and-rice-products",
+    hsnCode: "10063010",
+    image: "/images/products/rice_kerala_matta.jpg",
+    specs: "Bold Red Parboiled | Earthy Aroma | Sortex Cleaned",
+    origin: "Palakkad, Kerala, India"
+  },
+  {
+    id: "brown-rice",
+    name: "Unpolished Brown Rice",
+    category: "Rice & Rice Products",
+    categorySlug: "rice-and-rice-products",
+    hsnCode: "10062000",
+    image: "/images/products/rice_brown.jpg",
+    specs: "Whole Bran Intact | Low GI | Rich in Dietary Fiber",
+    origin: "Tamil Nadu & Andhra Pradesh, India"
+  },
+  {
+    id: "idli-rice",
+    name: "Idli Rice (Parboiled Short Grain)",
+    category: "Rice & Rice Products",
+    categorySlug: "rice-and-rice-products",
+    hsnCode: "10063010",
+    image: "/images/products/rice_idli.jpg",
+    specs: "Plump Short Grain | High Fermentation Yield | Sortex",
+    origin: "Tamil Nadu & Karnataka, India"
+  },
+  {
+    id: "seeraga-samba-rice",
+    name: "Seeraga Samba Aromatic Rice",
+    category: "Rice & Rice Products",
+    categorySlug: "rice-and-rice-products",
+    hsnCode: "10063090",
+    image: "/images/products/rice_seeraga_samba.jpg",
+    specs: "Fine Short Grain | Rich Traditional Aroma | Aged",
+    origin: "Thanjavur, Tamil Nadu, India"
+  },
 
   {
     id: "toor-dal",
@@ -273,6 +333,36 @@ export const individualProducts: IndividualProduct[] = [
     image: "/images/products/millet_foxtail.jpg",
     specs: "Dehulled Golden Grain | High Dietary Fiber",
     origin: "Andhra Pradesh & Tamil Nadu, India"
+  },
+  {
+    id: "little-millet-samai",
+    name: "Little Millet (Samai)",
+    category: "Millets & Superfoods",
+    categorySlug: "millets-and-superfoods",
+    hsnCode: "10082990",
+    image: "/images/products/millet_little.jpg",
+    specs: "Dehulled Sortex Cleaned | 99% Purity | Gluten-Free",
+    origin: "Tamil Nadu & Karnataka, India"
+  },
+  {
+    id: "kodo-millet-varagu",
+    name: "Kodo Millet (Varagu)",
+    category: "Millets & Superfoods",
+    categorySlug: "millets-and-superfoods",
+    hsnCode: "10082990",
+    image: "/images/products/millet_kodo.jpg",
+    specs: "High Fiber | Dehulled & Machine Cleaned | Moisture < 11%",
+    origin: "Tamil Nadu & Madhya Pradesh, India"
+  },
+  {
+    id: "barnyard-millet-kuthiraivali",
+    name: "Barnyard Millet (Kuthiraivali)",
+    category: "Millets & Superfoods",
+    categorySlug: "millets-and-superfoods",
+    hsnCode: "10082990",
+    image: "/images/products/millet_barnyard.jpg",
+    specs: "Low Carbohydrate | Rich in Iron & Fiber | Sortex",
+    origin: "Tamil Nadu & Uttarakhand, India"
   },
 
   {
